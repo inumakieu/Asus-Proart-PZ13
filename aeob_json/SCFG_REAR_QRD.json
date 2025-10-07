@@ -1,0 +1,8 @@
+Package ()
+{
+    "com.qti.sensormodule.ov13858.bin",
+    "com.qti.tuned.ov13858.bin",
+    0x000000000015006C,
+    0x00000000D855300B,
+    0x0000000000000000,
+},
